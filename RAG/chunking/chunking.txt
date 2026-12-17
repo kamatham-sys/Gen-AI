@@ -10,7 +10,7 @@ chunking technique--
 
 1. Fixed size chunking
 2. Chunk overlap chunking
-3. Sentance based chunking 
+3. Sentence based chunking 
 4. Paragraph based chunking
 5. Recursive chunking
 6. Sematic chunking
